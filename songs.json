@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": 1796211660180,
+ "updated": 1796213333287,
  "songs": [
   {
    "id": "smwt8rzgr0",
@@ -181,7 +181,14 @@
    "id": "seed15",
    "title": "Fanavotana",
    "meta": "AMPIFIAA",
-   "body": "Ny rànao nalatsaka ho fanavotana anay\nTeo amin’ny hazo fijaliana nanombohana Anao\nVoadihonao tokoa ny otanay, ny helokay\nAfaka tokoa zahay noho ny herinao\n\nRef: Derainay Ianao Jesosy fa nanavotra anay\nKa ny voninahitrao no asandratray\nIndro ho atolotrao ny fonay ho fanatitra ho anao\nRaiso Tompo ho anao mandrakizay\n\nIndreto izahay Jeso mba raiso ho Anao izao\nAza avelanao irery amin’izao fiainana izao\nSarotra ny lalana izay diavinay ety\nMila fanavotana ny ondrinao"
+   "body": "Ny rànao nalatsaka ho fanavotana anay\nTeo amin’ny hazo fijaliana nanombohana Anao\nVoadihonao tokoa ny otanay, ny helokay\nAfaka tokoa zahay noho ny herinao\n\nRef: Derainay Ianao Jesosy fa nanavotra anay\nKa ny voninahitrao no asandratray\nIndro ho atolotrao ny fonay ho fanatitra ho anao\nRaiso Tompo ho anao mandrakizay\n\nIndreto izahay Jeso mba raiso ho Anao izao\nAza avelanao irery amin’izao fiainana izao\nSarotra ny lalana izay diavinay ety\nMila fanavotana ny ondrinao",
+   "audio": [
+    {
+     "name": "FANAVOTANA.mp3",
+     "file": "audio/seed15_mx630uiz_FANAVOTANA.mp3",
+     "size": 6245769
+    }
+   ]
   },
   {
    "id": "seed16",
